@@ -3,37 +3,261 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cor &amp; Arte Pinturas</title>
+  <title>Cor &amp; Arte Pinturas — Pintura Profissional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Cor &amp; Arte Pinturas</h1>
-    <p>Serviços de pintura residencial e comercial</p>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#" class="logo">
+        <span class="logo-icone" aria-hidden="true"></span>
+        <span>Cor &amp; Arte <strong>Pinturas</strong></span>
+      </a>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#beneficios">Diferenciais</a>
+        <a href="#galeria">Trabalhos</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#orcamento" class="btn-menu">Orçamento Grátis</a>
+      </nav>
+    </div>
   </header>
 
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-texto">
+        <span class="etiqueta">Pintura Residencial e Comercial</span>
+        <h1>
+          Transforme seu imóvel com
+          <span class="texto-gradiente">pintura profissional</span>
+          e acabamento impecável
+        </h1>
+        <p>
+          Cuidamos de cada etapa: proteção total de móveis e pisos, preparação de paredes,
+          tintas de alta durabilidade e entrega limpa no prazo combinado.
+        </p>
+        <div class="hero-acoes">
+          <a href="#orcamento" class="btn btn-destaque">Solicitar Orçamento Grátis</a>
+          <a href="#servicos" class="btn btn-contorno">Conhecer Serviços</a>
+        </div>
+        <ul class="selos">
+          <li>Orçamento sem compromisso</li>
+          <li>Equipe própria qualificada</li>
+          <li>Garantia de 2 anos</li>
+        </ul>
+      </div>
+
+      <div class="hero-imagem">
+        <img src="imagens/pintura-residencial.svg" alt="Ambiente residencial recém-pintado">
+        <div class="hero-card-flutuante">
+          <strong>4.9 ★ Avaliação</strong>
+          <span>+450 projetos entregues</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="metricas" aria-label="Nossos números">
+    <div class="container metricas-grid">
+      <div class="metrica-item">
+        <strong>+450</strong>
+        <span>Imóveis pintados</span>
+      </div>
+      <div class="metrica-item">
+        <strong>2 Anos</strong>
+        <span>Garantia de acabamento</span>
+      </div>
+      <div class="metrica-item">
+        <strong>24h</strong>
+        <span>Retorno de orçamento</span>
+      </div>
+      <div class="metrica-item">
+        <strong>100%</strong>
+        <span>Proteção de móveis</span>
+      </div>
+    </div>
+  </section>
+
   <main>
-    <section class="catalogo">
-      <h2>Nossos Serviços</h2>
-      <div id="lista-servicos"></div>
+    <section id="servicos" class="secao">
+      <div class="container">
+        <div class="titulo-secao">
+          <span class="subtitulo-tag">Serviços</span>
+          <h2>Soluções completas de pintura</h2>
+          <p>Escolha o serviço ideal para sua casa, fachada, comércio ou parede decorativa.</p>
+        </div>
+        <div id="lista-servicos" class="grid-servicos"></div>
+      </div>
+    </section>
+
+    <section id="beneficios" class="secao secao-clara">
+      <div class="container">
+        <div class="titulo-secao">
+          <span class="subtitulo-tag">Diferenciais</span>
+          <h2>Por que escolher a Cor &amp; Arte?</h2>
+          <p>Método organizado para você renovar seu ambiente sem sujeira e sem atrasos.</p>
+        </div>
+        <div class="grid-beneficios">
+          <article class="beneficio-card">
+            <span class="beneficio-num">01</span>
+            <h3>Proteção Total</h3>
+            <p>Cobrimos móveis, pisos, rodapés e tomadas com lonas e fitas antes de iniciar o trabalho.</p>
+          </article>
+          <article class="beneficio-card">
+            <span class="beneficio-num">02</span>
+            <h3>Acabamento Fino</h3>
+            <p>Lixamento cuidadoso, correção com massa corrida e tintas premium de alta durabilidade.</p>
+          </article>
+          <article class="beneficio-card">
+            <span class="beneficio-num">03</span>
+            <h3>Prazo e Limpeza</h3>
+            <p>Cumprimos o cronograma combinado e entregamos o espaço limpo e pronto para uso.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="secao">
+      <div class="container">
+        <div class="titulo-secao">
+          <span class="subtitulo-tag">Portfólio</span>
+          <h2>Trabalhos em Destaque</h2>
+          <p>Confira exemplos dos ambientes e acabamentos que realizamos.</p>
+        </div>
+      </div>
+
+      <div class="carrossel">
+        <div class="slides">
+          <figure class="slide-item">
+            <img src="imagens/pintura-residencial.svg" alt="Pintura Residencial Interna">
+            <figcaption>Pintura Residencial</figcaption>
+          </figure>
+          <figure class="slide-item">
+            <img src="imagens/pintura-fachada.svg" alt="Pintura de Fachada">
+            <figcaption>Pintura de Fachada</figcaption>
+          </figure>
+          <figure class="slide-item">
+            <img src="imagens/textura-decorativa.svg" alt="Textura e Cimento Queimado">
+            <figcaption>Cimento Queimado</figcaption>
+          </figure>
+          <figure class="slide-item">
+            <img src="imagens/pintura-comercial.svg" alt="Pintura Comercial">
+            <figcaption>Pintura Comercial</figcaption>
+          </figure>
+
+          <!-- Duplicadas para rolagem contínua sem cortes -->
+          <figure class="slide-item" aria-hidden="true">
+            <img src="imagens/pintura-residencial.svg" alt="">
+            <figcaption>Pintura Residencial</figcaption>
+          </figure>
+          <figure class="slide-item" aria-hidden="true">
+            <img src="imagens/pintura-fachada.svg" alt="">
+            <figcaption>Pintura de Fachada</figcaption>
+          </figure>
+          <figure class="slide-item" aria-hidden="true">
+            <img src="imagens/textura-decorativa.svg" alt="">
+            <figcaption>Cimento Queimado</figcaption>
+          </figure>
+          <figure class="slide-item" aria-hidden="true">
+            <img src="imagens/pintura-comercial.svg" alt="">
+            <figcaption>Pintura Comercial</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="secao secao-clara">
+      <div class="container">
+        <div class="titulo-secao">
+          <span class="subtitulo-tag">Clientes</span>
+          <h2>O que dizem sobre nós</h2>
+          <p>Avaliações reais de quem já renovou seu imóvel com a nossa equipe.</p>
+        </div>
+        <div class="grid-depoimentos">
+          <blockquote class="depoimento-card">
+            <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+            <p>"Protegeram todos os móveis da sala e entregaram meu apartamento antes do prazo. Ficou impecável."</p>
+            <footer>— Mariana Costa • Pintura Residencial</footer>
+          </blockquote>
+          <blockquote class="depoimento-card">
+            <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+            <p>"A fachada da minha casa ganhou vida nova. Equipe pontual, educada e muito caprichosa."</p>
+            <footer>— Roberto Almeida • Pintura de Fachada</footer>
+          </blockquote>
+          <blockquote class="depoimento-card">
+            <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+            <p>"Pintaram nosso escritório no fim de semana, sem cheiro forte na segunda-feira. Recomendo muito!"</p>
+            <footer>— Fernanda Lima • Pintura Comercial</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="orcamento" class="secao secao-orcamento">
+      <div class="container orcamento-grid">
+        <div class="orcamento-texto">
+          <span class="etiqueta etiqueta-escura">Orçamento Rápido</span>
+          <h2>Peça seu orçamento gratuito</h2>
+          <p>
+            Informe o serviço e a metragem aproximada para ver uma estimativa imediata
+            e agendar uma visita técnica sem compromisso.
+          </p>
+
+          <div class="estimativa-card" aria-live="polite">
+            <span>Estimativa inicial de mão de obra</span>
+            <strong id="valor-estimado">R$ 1.400,00</strong>
+            <small id="detalhe-estimativa">50 m² • Pintura Residencial</small>
+          </div>
+        </div>
+
+        <form id="form-orcamento" class="form-orcamento">
+          <div class="campo-duplo">
+            <div class="campo">
+              <label for="nome">Seu nome</label>
+              <input id="nome" type="text" placeholder="Ex.: João Silva" required>
+            </div>
+            <div class="campo">
+              <label for="whatsapp">WhatsApp</label>
+              <input id="whatsapp" type="tel" placeholder="(11) 99999-0000" required>
+            </div>
+          </div>
+
+          <div class="campo-duplo">
+            <div class="campo">
+              <label for="servico">Serviço desejado</label>
+              <select id="servico" required></select>
+            </div>
+            <div class="campo">
+              <label for="metragem">Área aproximada (m²)</label>
+              <input id="metragem" type="number" min="10" max="5000" value="50" required>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Detalhes do imóvel (opcional)</label>
+            <textarea id="mensagem" rows="3" placeholder="Ex.: Sala e 2 quartos, precisa de massa corrida..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-destaque btn-largura">Solicitar Orçamento Grátis</button>
+          <div id="confirmacao" class="confirmacao" hidden></div>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>Cor &amp; Arte Pinturas - 2026</p>
-
-    <div class="carrossel">
-      <div class="slides">
-        <img src="imagens/pintura-residencial.svg" alt="Pintura Residencial Interna">
-        <img src="imagens/pintura-fachada.svg" alt="Pintura de Fachada">
-        <img src="imagens/textura-decorativa.svg" alt="Textura e Cimento Queimado">
-        <img src="imagens/pintura-comercial.svg" alt="Pintura Comercial">
-
-        <!-- Duplicadas para o loop contínuo ficar sem cortes -->
-        <img src="imagens/pintura-residencial.svg" alt="Pintura Residencial Interna">
-        <img src="imagens/pintura-fachada.svg" alt="Pintura de Fachada">
-        <img src="imagens/textura-decorativa.svg" alt="Textura e Cimento Queimado">
-        <img src="imagens/pintura-comercial.svg" alt="Pintura Comercial">
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <strong>Cor &amp; Arte Pinturas</strong>
+        <p>Pintura residencial, comercial e acabamentos decorativos.</p>
+      </div>
+      <div class="rodape-info">
+        <p>WhatsApp: (11) 99999-0000</p>
+        <p>Atendimento: Seg a Sáb, 08h às 18h</p>
+        <p>&copy; 2026 Cor &amp; Arte Pinturas</p>
       </div>
     </div>
   </footer>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="paintSwipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="380" fill="url(#wallGrad)"/>
+  <rect y="380" width="800" height="120" fill="#cbd5e1"/>
+  <rect y="372" width="800" height="10" fill="#ffffff"/>
+  <rect x="260" y="0" width="540" height="372" fill="url(#paintSwipe)" opacity="0.9"/>
+  <rect x="70" y="65" width="140" height="190" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="5"/>
+  <rect x="82" y="77" width="54" height="80" fill="#bae6fd"/>
+  <rect x="144" y="77" width="54" height="80" fill="#bae6fd"/>
+  <rect x="82" y="165" width="54" height="78" fill="#7dd3fc"/>
+  <rect x="144" y="165" width="54" height="78" fill="#7dd3fc"/>
+  <rect x="360" y="275" width="290" height="65" rx="12" fill="#f8fafc"/>
+  <rect x="375" y="235" width="260" height="50" rx="10" fill="#e2e8f0"/>
+  <rect x="355" y="260" width="30" height="85" rx="8" fill="#cbd5e1"/>
+  <rect x="625" y="260" width="30" height="85" rx="8" fill="#cbd5e1"/>
+  <rect x="375" y="340" width="12" height="32" fill="#334155"/>
+  <rect x="623" y="340" width="12" height="32" fill="#334155"/>
+  <rect x="455" y="75" width="100" height="125" rx="4" fill="#ffffff" stroke="#1e293b" stroke-width="4"/>
+  <circle cx="505" cy="128" r="24" fill="#d97706" opacity="0.9"/>
+  <path d="M475 168 L505 135 L535 168 Z" fill="#1e293b" opacity="0.85"/>
+  <rect x="120" y="355" width="110" height="22" rx="4" fill="#1e293b"/>
+  <rect x="135" y="348" width="45" height="12" rx="4" fill="#0f766e"/>
+  <rect x="245" y="210" width="60" height="22" rx="8" fill="#0f766e"/>
+  <path d="M275 232 L275 260 L292 260 L292 315" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  <rect x="285" y="305" width="14" height="45" rx="6" fill="#d97706"/>
+</svg>
